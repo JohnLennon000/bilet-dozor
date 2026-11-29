@@ -1477,8 +1477,8 @@
     "message": "Нет связи с источником (ConnectionError)"
    },
    "last_ok": {
-    "at": 1795971668,
-    "ms": 381,
+    "at": 1795975265,
+    "ms": 78,
     "status": 200
    }
   }
@@ -1512,7 +1512,7 @@
  "watches": {
   "flight:2026-12-27": {
    "good": {
-    "at": 1795971668,
+    "at": 1795975265,
     "snapshot": {
      "at": 1795948258,
      "date": "2026-12-27",
@@ -1537,7 +1537,7 @@
     }
    },
    "last": {
-    "at": 1795971668,
+    "at": 1795975265,
     "ok": true
    },
    "meta": {
@@ -1555,7 +1555,7 @@
     ],
     "offers_seen": {
      "RT301@2026-12-27T19:40:00+03:00": {
-      "at": 1795973453,
+      "at": 1795975265,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1573,13 +1573,13 @@
      }
     }
    },
-   "tried_at": 1795973453
+   "tried_at": 1795975265
   },
   "flight:2027-01-09": {
    "good": {
-    "at": 1795973453,
+    "at": 1795975265,
     "snapshot": {
-     "at": 1795973453,
+     "at": 1795975265,
      "date": "2027-01-09",
      "offers": [
       {
@@ -1590,7 +1590,7 @@
        "duration_min": 105,
        "flight_number": "RT301",
        "key": "RT301@2027-01-09T20:10:00+03:00",
-       "link": "https://www.aviasales.ru/search/UUA0901MOW1?t=RT17995254001799531700000105UUAVKO_69bb3ce77c6a01e69c8d8b59400efc0b_18675&search_date=29112026&expected_price_uuid=01a2285b-557c-8031-2ccb-52890fb9fdc4&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR1%7CTBC1&itinerary_key=zJnTA_jbp04nGXHE0YZEWQ&expected_price_source=share&expected_price_currency=rub&expected_price=18675",
+       "link": "https://www.aviasales.ru/search/UUA0901MOW1?t=RT17995254001799531700000105UUAVKO_69bb3ce77c6a01e69c8d8b59400efc0b_18675&search_date=29112026&expected_price_uuid=01a2285f-2a00-8030-ef32-26691e5328ed&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR1%7CTBC1&itinerary_key=zJnTA_jbp04nGXHE0YZEWQ&expected_price_source=share&expected_price_currency=rub&expected_price=18675",
        "origin_airport": "UUA",
        "price": 18675,
        "source": "travelpayouts",
@@ -1602,7 +1602,7 @@
     }
    },
    "last": {
-    "at": 1795971668,
+    "at": 1795975265,
     "ok": true
    },
    "meta": {
@@ -1620,7 +1620,7 @@
     ],
     "offers_seen": {
      "RT301@2027-01-09T20:10:00+03:00": {
-      "at": 1795973453,
+      "at": 1795975265,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1629,7 +1629,7 @@
        "duration_min": 105,
        "flight_number": "RT301",
        "key": "RT301@2027-01-09T20:10:00+03:00",
-       "link": "https://www.aviasales.ru/search/UUA0901MOW1?t=RT17995254001799531700000105UUAVKO_69bb3ce77c6a01e69c8d8b59400efc0b_18675&search_date=29112026&expected_price_uuid=01a2285b-557c-8031-2ccb-52890fb9fdc4&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR1%7CTBC1&itinerary_key=zJnTA_jbp04nGXHE0YZEWQ&expected_price_source=share&expected_price_currency=rub&expected_price=18675",
+       "link": "https://www.aviasales.ru/search/UUA0901MOW1?t=RT17995254001799531700000105UUAVKO_69bb3ce77c6a01e69c8d8b59400efc0b_18675&search_date=29112026&expected_price_uuid=01a2285f-2a00-8030-ef32-26691e5328ed&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR1%7CTBC1&itinerary_key=zJnTA_jbp04nGXHE0YZEWQ&expected_price_source=share&expected_price_currency=rub&expected_price=18675",
        "origin_airport": "UUA",
        "price": 18675,
        "source": "travelpayouts",
@@ -1638,11 +1638,11 @@
      }
     }
    },
-   "tried_at": 1795973453
+   "tried_at": 1795975265
   },
   "flight:2027-01-10": {
    "good": {
-    "at": 1795971668,
+    "at": 1795975265,
     "snapshot": {
      "at": 1795966255,
      "date": "2027-01-10",
@@ -1667,7 +1667,7 @@
     }
    },
    "last": {
-    "at": 1795971668,
+    "at": 1795975265,
     "ok": true
    },
    "meta": {
@@ -1685,7 +1685,7 @@
     ],
     "offers_seen": {
      "RT301@2027-01-10T19:40:00+03:00": {
-      "at": 1795973453,
+      "at": 1795975265,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1703,7 +1703,7 @@
      }
     }
    },
-   "tried_at": 1795973453
+   "tried_at": 1795975265
   },
   "train:2027-01-09": {
    "good": {
