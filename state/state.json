@@ -1,6 +1,21 @@
 {
- "digest_day": "2026-11-28",
+ "digest_day": "2026-11-29",
  "events": [
+  {
+   "body": "🚆 09.01: билетов нет, проверено 29.11 08:50\n✈️ 27.12: есть 1 вариант(ов), от 11 310 ₽\n✈️ 09.01: есть 1 вариант(ов), от 18 675 ₽, за сутки −64 ₽\n✈️ 10.01: есть 1 вариант(ов), от 14 941 ₽, за сутки +27 ₽",
+   "delivery": {
+    "push": {
+     "failed": 0,
+     "ok": 1
+    },
+    "telegram": null
+   },
+   "kind": "digest",
+   "t": 1795932067,
+   "title": "📋 Сводка: слежу за билетами",
+   "urgent": false,
+   "watch": "train:2027-01-09"
+  },
   {
    "body": "Проверка 09.01.2027 (сб) работает в штатном режиме.",
    "delivery": {
@@ -1432,8 +1447,8 @@
     "message": "Нет связи с источником (ConnectionError)"
    },
    "last_ok": {
-    "at": 1795928466,
-    "ms": 1269,
+    "at": 1795932067,
+    "ms": 3935,
     "status": 200
    }
   }
@@ -1467,7 +1482,7 @@
  "watches": {
   "flight:2026-12-27": {
    "good": {
-    "at": 1795928466,
+    "at": 1795932067,
     "snapshot": {
      "at": 1795888863,
      "date": "2026-12-27",
@@ -1492,7 +1507,7 @@
     }
    },
    "last": {
-    "at": 1795928466,
+    "at": 1795932067,
     "ok": true
    },
    "meta": {
@@ -1510,7 +1525,7 @@
     ],
     "offers_seen": {
      "RT301@2026-12-27T19:40:00+03:00": {
-      "at": 1795930257,
+      "at": 1795932067,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1528,13 +1543,13 @@
      }
     }
    },
-   "tried_at": 1795930257
+   "tried_at": 1795932067
   },
   "flight:2027-01-09": {
    "good": {
-    "at": 1795928466,
+    "at": 1795932067,
     "snapshot": {
-     "at": 1795915862,
+     "at": 1795932067,
      "date": "2027-01-09",
      "offers": [
       {
@@ -1545,7 +1560,7 @@
        "duration_min": 105,
        "flight_number": "RT301",
        "key": "RT301@2027-01-09T20:10:00+03:00",
-       "link": "https://www.aviasales.ru/search/UUA0901MOW1?t=RT17995254001799531700000105UUAVKO_69bb3ce77c6a01e69c8d8b59400efc0b_18675&search_date=29112026&expected_price_uuid=01a224df-6f70-8030-697f-c4c339733b2f&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR1%7CTBC1&itinerary_key=zJnTA_jbp04nGXHE0YZEWQ&expected_price_source=share&expected_price_currency=rub&expected_price=18675",
+       "link": "https://www.aviasales.ru/search/UUA0901MOW1?t=RT17995254001799531700000105UUAVKO_69bb3ce77c6a01e69c8d8b59400efc0b_18675&search_date=29112026&expected_price_uuid=01a225df-e20a-8030-adb0-806f7ab7d28e&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR1%7CTBC1&itinerary_key=zJnTA_jbp04nGXHE0YZEWQ&expected_price_source=share&expected_price_currency=rub&expected_price=18675",
        "origin_airport": "UUA",
        "price": 18675,
        "source": "travelpayouts",
@@ -1557,7 +1572,7 @@
     }
    },
    "last": {
-    "at": 1795928466,
+    "at": 1795932067,
     "ok": true
    },
    "meta": {
@@ -1575,7 +1590,7 @@
     ],
     "offers_seen": {
      "RT301@2027-01-09T20:10:00+03:00": {
-      "at": 1795930257,
+      "at": 1795932067,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1584,7 +1599,7 @@
        "duration_min": 105,
        "flight_number": "RT301",
        "key": "RT301@2027-01-09T20:10:00+03:00",
-       "link": "https://www.aviasales.ru/search/UUA0901MOW1?t=RT17995254001799531700000105UUAVKO_69bb3ce77c6a01e69c8d8b59400efc0b_18675&search_date=29112026&expected_price_uuid=01a224df-6f70-8030-697f-c4c339733b2f&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR1%7CTBC1&itinerary_key=zJnTA_jbp04nGXHE0YZEWQ&expected_price_source=share&expected_price_currency=rub&expected_price=18675",
+       "link": "https://www.aviasales.ru/search/UUA0901MOW1?t=RT17995254001799531700000105UUAVKO_69bb3ce77c6a01e69c8d8b59400efc0b_18675&search_date=29112026&expected_price_uuid=01a225df-e20a-8030-adb0-806f7ab7d28e&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR1%7CTBC1&itinerary_key=zJnTA_jbp04nGXHE0YZEWQ&expected_price_source=share&expected_price_currency=rub&expected_price=18675",
        "origin_airport": "UUA",
        "price": 18675,
        "source": "travelpayouts",
@@ -1593,11 +1608,11 @@
      }
     }
    },
-   "tried_at": 1795930257
+   "tried_at": 1795932067
   },
   "flight:2027-01-10": {
    "good": {
-    "at": 1795928466,
+    "at": 1795932067,
     "snapshot": {
      "at": 1795915862,
      "date": "2027-01-10",
@@ -1622,7 +1637,7 @@
     }
    },
    "last": {
-    "at": 1795928466,
+    "at": 1795932067,
     "ok": true
    },
    "meta": {
@@ -1640,7 +1655,7 @@
     ],
     "offers_seen": {
      "RT301@2027-01-10T19:40:00+03:00": {
-      "at": 1795930257,
+      "at": 1795932067,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1658,7 +1673,7 @@
      }
     }
    },
-   "tried_at": 1795930257
+   "tried_at": 1795932067
   },
   "train:2027-01-09": {
    "good": {
