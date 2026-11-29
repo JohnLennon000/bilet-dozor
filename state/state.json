@@ -1418,8 +1418,8 @@
     "message": "Нет связи с источником (ConnectionError)"
    },
    "last_ok": {
-    "at": 1795922443,
-    "ms": 2667,
+    "at": 1795924864,
+    "ms": 1200,
     "status": 200
    }
   },
@@ -1432,8 +1432,8 @@
     "message": "Нет связи с источником (ConnectionError)"
    },
    "last_ok": {
-    "at": 1795921270,
-    "ms": 2362,
+    "at": 1795924864,
+    "ms": 1306,
     "status": 200
    }
   }
@@ -1467,7 +1467,7 @@
  "watches": {
   "flight:2026-12-27": {
    "good": {
-    "at": 1795921270,
+    "at": 1795924864,
     "snapshot": {
      "at": 1795888863,
      "date": "2026-12-27",
@@ -1492,10 +1492,8 @@
     }
    },
    "last": {
-    "at": 1795923061,
-    "error": "Нет связи с источником (ConnectionError)",
-    "kind": "network",
-    "ok": false
+    "at": 1795924864,
+    "ok": true
    },
    "meta": {
     "available_since": 1794342787,
@@ -1506,20 +1504,13 @@
      }
     },
     "first_available_at": 1794342787,
-    "health": {
-     "travelpayouts": {
-      "kind": "network",
-      "message": "Нет связи с источником (ConnectionError)",
-      "notified_at": null,
-      "since": 1795923061
-     }
-    },
+    "health": {},
     "known": [
      "RT301@2026-12-27T19:40:00+03:00"
     ],
     "offers_seen": {
      "RT301@2026-12-27T19:40:00+03:00": {
-      "at": 1795921270,
+      "at": 1795924864,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1537,11 +1528,11 @@
      }
     }
    },
-   "tried_at": 1795923061
+   "tried_at": 1795924864
   },
   "flight:2027-01-09": {
    "good": {
-    "at": 1795921270,
+    "at": 1795924864,
     "snapshot": {
      "at": 1795915862,
      "date": "2027-01-09",
@@ -1566,10 +1557,8 @@
     }
    },
    "last": {
-    "at": 1795923061,
-    "error": "Нет связи с источником (ConnectionError)",
-    "kind": "network",
-    "ok": false
+    "at": 1795924864,
+    "ok": true
    },
    "meta": {
     "available_since": 1795522241,
@@ -1580,20 +1569,13 @@
      }
     },
     "first_available_at": 1795522241,
-    "health": {
-     "travelpayouts": {
-      "kind": "network",
-      "message": "Нет связи с источником (ConnectionError)",
-      "notified_at": null,
-      "since": 1795923061
-     }
-    },
+    "health": {},
     "known": [
      "RT301@2027-01-09T20:10:00+03:00"
     ],
     "offers_seen": {
      "RT301@2027-01-09T20:10:00+03:00": {
-      "at": 1795921270,
+      "at": 1795924864,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1611,11 +1593,11 @@
      }
     }
    },
-   "tried_at": 1795923061
+   "tried_at": 1795924864
   },
   "flight:2027-01-10": {
    "good": {
-    "at": 1795921270,
+    "at": 1795924864,
     "snapshot": {
      "at": 1795915862,
      "date": "2027-01-10",
@@ -1640,10 +1622,8 @@
     }
    },
    "last": {
-    "at": 1795923061,
-    "error": "Нет связи с источником (ConnectionError)",
-    "kind": "network",
-    "ok": false
+    "at": 1795924864,
+    "ok": true
    },
    "meta": {
     "available_since": 1795522241,
@@ -1654,20 +1634,13 @@
      }
     },
     "first_available_at": 1795522241,
-    "health": {
-     "travelpayouts": {
-      "kind": "network",
-      "message": "Нет связи с источником (ConnectionError)",
-      "notified_at": null,
-      "since": 1795923061
-     }
-    },
+    "health": {},
     "known": [
      "RT301@2027-01-10T19:40:00+03:00"
     ],
     "offers_seen": {
      "RT301@2027-01-10T19:40:00+03:00": {
-      "at": 1795921270,
+      "at": 1795924864,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1685,11 +1658,11 @@
      }
     }
    },
-   "tried_at": 1795923061
+   "tried_at": 1795924864
   },
   "train:2027-01-09": {
    "good": {
-    "at": 1795922443,
+    "at": 1795924864,
     "snapshot": {
      "all_numbers": [
       "301У"
