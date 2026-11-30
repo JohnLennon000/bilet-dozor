@@ -1478,8 +1478,8 @@
     "message": "Нет связи с источником (таймаут)"
    },
    "last_ok": {
-    "at": 1795998041,
-    "ms": 1358,
+    "at": 1795999242,
+    "ms": 1518,
     "status": 200
    }
   },
@@ -1765,23 +1765,14 @@
     }
    },
    "last": {
-    "at": 1795998662,
-    "error": "Нет связи с источником (таймаут)",
-    "kind": "network",
-    "ok": false
+    "at": 1795999242,
+    "ok": true
    },
    "meta": {
     "available_since": null,
     "baselines": {},
     "first_available_at": 1795095059,
-    "health": {
-     "rzd": {
-      "kind": "network",
-      "message": "Нет связи с источником (таймаут)",
-      "notified_at": null,
-      "since": 1795998662
-     }
-    },
+    "health": {},
     "known": [
      "301У"
     ],
