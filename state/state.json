@@ -1538,8 +1538,8 @@
     "message": "Нет связи с источником (таймаут)"
    },
    "last_ok": {
-    "at": 1796083843,
-    "ms": 2338,
+    "at": 1796085654,
+    "ms": 1947,
     "status": 200
    }
   },
@@ -1782,7 +1782,7 @@
   },
   "train:2027-01-09": {
    "good": {
-    "at": 1796083843,
+    "at": 1796085654,
     "snapshot": {
      "all_numbers": [
       "301У"
@@ -1825,23 +1825,14 @@
     }
    },
    "last": {
-    "at": 1796085070,
-    "error": "Нет связи с источником (таймаут)",
-    "kind": "network",
-    "ok": false
+    "at": 1796085654,
+    "ok": true
    },
    "meta": {
     "available_since": null,
     "baselines": {},
     "first_available_at": 1795095059,
-    "health": {
-     "rzd": {
-      "kind": "network",
-      "message": "Нет связи с источником (таймаут)",
-      "notified_at": null,
-      "since": 1796085070
-     }
-    },
+    "health": {},
     "known": [
      "301У"
     ],
