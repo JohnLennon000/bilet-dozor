@@ -1825,23 +1825,14 @@
     }
    },
    "last": {
-    "at": 1796109046,
-    "error": "Нет связи с источником (таймаут)",
-    "kind": "network",
-    "ok": false
+    "at": 1796109650,
+    "ok": true
    },
    "meta": {
     "available_since": null,
     "baselines": {},
     "first_available_at": 1795095059,
-    "health": {
-     "rzd": {
-      "kind": "network",
-      "message": "Нет связи с источником (таймаут)",
-      "notified_at": null,
-      "since": 1796109046
-     }
-    },
+    "health": {},
     "known": [
      "301У"
     ],
