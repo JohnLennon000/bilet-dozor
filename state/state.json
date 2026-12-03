@@ -2,6 +2,36 @@
  "digest_day": "2026-12-02",
  "events": [
   {
+   "body": "КУПЕ — 92 места от 6 465 ₽ · ПЛАЦ — 40 мест от 4 432 ₽. Всего 132 места. Туймазы 17:47 → Москва 17:38.",
+   "delivery": {
+    "push": {
+     "failed": 0,
+     "ok": 1
+    },
+    "telegram": null
+   },
+   "kind": "tickets_appeared",
+   "t": 1796262051,
+   "title": "🚆 Появились билеты 229Э · 09.01",
+   "urgent": true,
+   "watch": "train:2027-01-09"
+  },
+  {
+   "body": "Проверка 09.01.2027 (сб) работает в штатном режиме.",
+   "delivery": {
+    "push": {
+     "failed": 0,
+     "ok": 1
+    },
+    "telegram": null
+   },
+   "kind": "source_recovered",
+   "t": 1796262051,
+   "title": "✅ РЖД снова отвечает",
+   "urgent": false,
+   "watch": "train:2027-01-09"
+  },
+  {
    "body": "РЖД: Нет связи с источником (таймаут). Не получается уже 1530 мин — пока это не исправлено, уведомления о билетах не придут.",
    "delivery": {
     "push": {
@@ -1470,36 +1500,6 @@
    "title": "✅ РЖД снова отвечает",
    "urgent": false,
    "watch": "train:2027-01-09"
-  },
-  {
-   "body": "РЖД: Нет связи с источником (таймаут). Не получается уже 99 мин — пока это не исправлено, уведомления о билетах не придут.",
-   "delivery": {
-    "push": {
-     "failed": 0,
-     "ok": 1
-    },
-    "telegram": null
-   },
-   "kind": "source_error",
-   "t": 1793878251,
-   "title": "⚠️ Не могу проверить билеты РЖД 29.12 · Москва → Сакмарская",
-   "urgent": false,
-   "watch": "train2:2026-12-29"
-  },
-  {
-   "body": "🚆 09.01: билетов нет, проверено 05.11 02:40 (сейчас ошибка источника: Нет связи с источником (таймаут))\n🚆 25.12 Москва → Уруссу: есть 2 места, от 6 107 ₽ (сейчас ошибка источника: Нет связи с источником (таймаут))\n✈️ 09.01: билетов нет в выдаче Aviasales, проверено 05.11 08:40\n✈️ 10.01: билетов нет в выдаче Aviasales, проверено 05.11 08:40",
-   "delivery": {
-    "push": {
-     "failed": 0,
-     "ok": 1
-    },
-    "telegram": null
-   },
-   "kind": "digest",
-   "t": 1793858465,
-   "title": "📋 Сводка: слежу за билетами",
-   "urgent": false,
-   "watch": "train:2027-01-09"
   }
  ],
  "fingerprint": {
@@ -1530,7 +1530,7 @@
  },
  "sources": {
   "rzd": {
-   "excerpt": "{\n  \"OriginStationCode\" : \"2024750\",\n  \"DestinationStationCode\" : \"2000000\",\n  \"Trains\" : [ {\n    \"CarGroups\" : [ ],\n    \"IsFromSchedule\" : true,\n    \"IsTourPackagePossible\" : false,\n    \"CarTransportationsFreePlacesCount\" : null,\n    \"ActualMovement\" : null,\n    \"CategoryId\" : null,\n    \"ScheduleId\" : null,\n    \"BaggageCarsThreads\" : null,\n    \"CarTransportationCoachesThreads\" : null,\n    \"Provider\" : \"P1\",\n    \"IsWaitListAvailable\" : true,\n    \"BaggageTotalPlaceQuantity\" : 0,\n    \"HasElectronicRegistration\" : true,\n    \"HasCarTransportationCoaches\" : false,\n    \"HasDynamicPricingCars\" : false,\n    \"HasTwoStoreyCars\" : false,\n    \"HasSpecialSaleMode\" : false,\n    \"Carriers\" : [ \"ФПК\" ],\n    \"CarrierDisplayNames\" : [ \"ФПК\" ],\n    \"Id\" : 1,\n    \"IsBranded\" : false,\n    \"CarNumeration\" : \"Unknown\",\n    \"TrainNumber\" : \"301У\",\n    \"TrainNumberToGetRoute\" : \"301У\",\n    \"DisplayTrainNumber\" : \"301У\",\n    \"TrainDescription\" : null,\n    \"TrainName\" : \"\",\n    \"TrainNameEn\" : null,\n    \"TransportType\" : \"Train\",\n    \"OriginName\" : null,\n    \"InitialStationName\" : \"Челябинск-Главный\",\n    \"OriginStationCode\" : \"2024750\",\n    \"OriginStationInfo\" : {\n      \"StationName\" : \"Туймазы\",\n      \"Sta",
+   "excerpt": "{\n  \"OriginStationCode\" : \"2024750\",\n  \"DestinationStationCode\" : \"2000000\",\n  \"Trains\" : [ {\n    \"CarGroups\" : [ {\n      \"Carriers\" : [ \"ФПК\" ],\n      \"CarrierDisplayNames\" : [ \"ФПК\" ],\n      \"ServiceClasses\" : [ \"2К\" ],\n      \"MinPrice\" : 8149.5,\n      \"MaxPrice\" : 12480.4,\n      \"HasPlacesWithChild\" : false,\n      \"HasPlacesForLargeFamily\" : false,\n      \"CarType\" : \"Compartment\",\n      \"CarTypeName\" : \"КУПЕ\",\n      \"PlaceQuantity\" : 0,\n      \"LowerPlaceQuantity\" : 1,\n      \"UpperPlaceQuantity\" : 2,\n      \"LowerSidePlaceQuantity\" : 0,\n      \"UpperSidePlaceQuantity\" : 0,\n      \"PlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"LowerPlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"UpperPlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"MalePlaceQuantity\" : 0,\n      \"FemalePlaceQuantity\" : 0,\n      \"LargeFamilyPlaceQuantity\" : 0,\n      \"EmptyCabinQuantity\" : 0,\n      \"MixedCabinQuantity\" : 0,\n      \"IsSaleForbidden\" : false,\n      \"AvailabilityIndication\" : \"Available\",\n      \"CarDescriptions\" : [ \"Д Ж\" ],\n      \"ServiceClassNameRu\" : null,\n      \"ServiceClassNameEn\" : null,\n      \"InternationalServiceClasses\" : [ \"\" ],\n      \"ServiceCosts\" : [ 450.0 ],\n ",
    "last_error": {
     "at": 1796260243,
     "excerpt": "",
@@ -1538,8 +1538,8 @@
     "message": "Нет связи с источником (таймаут)"
    },
    "last_ok": {
-    "at": 1796121655,
-    "ms": 4589,
+    "at": 1796262051,
+    "ms": 1976,
     "status": 200
    }
   },
@@ -1782,13 +1782,13 @@
   },
   "train:2027-01-09": {
    "good": {
-    "at": 1796121655,
+    "at": 1796262051,
     "snapshot": {
      "all_numbers": [
       "301У",
       "229Э"
      ],
-     "at": 1796112074,
+     "at": 1796262051,
      "date": "2027-01-09",
      "partial": false,
      "route": {
@@ -1827,11 +1827,26 @@
        "depart_local": "2027-01-09T17:47:00",
        "display_number": "229Э",
        "from": "Туймазы",
-       "groups": [],
-       "min_price": null,
+       "groups": [
+        {
+         "key": "Compartment|",
+         "label": "КУПЕ",
+         "max_price": 12480.4,
+         "min_price": 6465.2,
+         "seats": 92
+        },
+        {
+         "key": "ReservedSeat|",
+         "label": "ПЛАЦ",
+         "max_price": 4432.4,
+         "min_price": 4432.4,
+         "seats": 40
+        }
+       ],
+       "min_price": 4432.4,
        "no_data": false,
        "number": "229Э",
-       "seats": 0,
+       "seats": 132,
        "to": "Москва Казанская (Казанский вокзал)"
       }
      ],
@@ -1839,23 +1854,23 @@
     }
    },
    "last": {
-    "at": 1796260243,
-    "error": "Нет связи с источником (таймаут)",
-    "kind": "network",
-    "ok": false
+    "at": 1796262051,
+    "ok": true
    },
    "meta": {
-    "available_since": null,
-    "baselines": {},
-    "first_available_at": 1795095059,
-    "health": {
-     "rzd": {
-      "kind": "network",
-      "message": "Нет связи с источником (таймаут)",
-      "notified_at": 1796215852,
-      "since": 1796124043
+    "available_since": 1796262051,
+    "baselines": {
+     "229Э|Compartment|": {
+      "at": 1796262051,
+      "price": 6465.2
+     },
+     "229Э|ReservedSeat|": {
+      "at": 1796262051,
+      "price": 4432.4
      }
     },
+    "first_available_at": 1795095059,
+    "health": {},
     "known": [
      "301У",
      "229Э"
