@@ -1532,7 +1532,7 @@
   "rzd": {
    "excerpt": "{\n  \"OriginStationCode\" : \"2024750\",\n  \"DestinationStationCode\" : \"2000000\",\n  \"Trains\" : [ {\n    \"CarGroups\" : [ {\n      \"Carriers\" : [ \"ФПК\" ],\n      \"CarrierDisplayNames\" : [ \"ФПК\" ],\n      \"ServiceClasses\" : [ \"2К\" ],\n      \"MinPrice\" : 8149.5,\n      \"MaxPrice\" : 12480.4,\n      \"HasPlacesWithChild\" : false,\n      \"HasPlacesForLargeFamily\" : false,\n      \"CarType\" : \"Compartment\",\n      \"CarTypeName\" : \"КУПЕ\",\n      \"PlaceQuantity\" : 0,\n      \"LowerPlaceQuantity\" : 1,\n      \"UpperPlaceQuantity\" : 2,\n      \"LowerSidePlaceQuantity\" : 0,\n      \"UpperSidePlaceQuantity\" : 0,\n      \"PlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"LowerPlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"UpperPlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"MalePlaceQuantity\" : 0,\n      \"FemalePlaceQuantity\" : 0,\n      \"LargeFamilyPlaceQuantity\" : 0,\n      \"EmptyCabinQuantity\" : 0,\n      \"MixedCabinQuantity\" : 0,\n      \"IsSaleForbidden\" : false,\n      \"AvailabilityIndication\" : \"Available\",\n      \"CarDescriptions\" : [ \"Д Ж\" ],\n      \"ServiceClassNameRu\" : null,\n      \"ServiceClassNameEn\" : null,\n      \"InternationalServiceClasses\" : [ \"\" ],\n      \"ServiceCosts\" : [ 450.0 ],\n ",
    "last_error": {
-    "at": 1796260243,
+    "at": 1796265055,
     "excerpt": "",
     "kind": "network",
     "message": "Нет связи с источником (таймаут)"
@@ -1552,8 +1552,8 @@
     "message": "Нет связи с источником (ConnectionError)"
    },
    "last_ok": {
-    "at": 1796261469,
-    "ms": 123,
+    "at": 1796265055,
+    "ms": 147,
     "status": 200
    }
   }
@@ -1587,7 +1587,7 @@
  "watches": {
   "flight:2026-12-27": {
    "good": {
-    "at": 1796261469,
+    "at": 1796265055,
     "snapshot": {
      "at": 1796146258,
      "date": "2026-12-27",
@@ -1612,7 +1612,7 @@
     }
    },
    "last": {
-    "at": 1796261469,
+    "at": 1796265055,
     "ok": true
    },
    "meta": {
@@ -1630,7 +1630,7 @@
     ],
     "offers_seen": {
      "RT301@2026-12-27T19:40:00+03:00": {
-      "at": 1796263267,
+      "at": 1796265055,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1648,11 +1648,11 @@
      }
     }
    },
-   "tried_at": 1796263267
+   "tried_at": 1796265055
   },
   "flight:2027-01-09": {
    "good": {
-    "at": 1796261469,
+    "at": 1796265055,
     "snapshot": {
      "at": 1796254269,
      "date": "2027-01-09",
@@ -1677,7 +1677,7 @@
     }
    },
    "last": {
-    "at": 1796261469,
+    "at": 1796265055,
     "ok": true
    },
    "meta": {
@@ -1695,7 +1695,7 @@
     ],
     "offers_seen": {
      "RT301@2027-01-09T20:10:00+03:00": {
-      "at": 1796263267,
+      "at": 1796265055,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1713,11 +1713,11 @@
      }
     }
    },
-   "tried_at": 1796263267
+   "tried_at": 1796265055
   },
   "flight:2027-01-10": {
    "good": {
-    "at": 1796261469,
+    "at": 1796265055,
     "snapshot": {
      "at": 1796254269,
      "date": "2027-01-10",
@@ -1742,7 +1742,7 @@
     }
    },
    "last": {
-    "at": 1796261469,
+    "at": 1796265055,
     "ok": true
    },
    "meta": {
@@ -1760,7 +1760,7 @@
     ],
     "offers_seen": {
      "RT301@2027-01-10T19:40:00+03:00": {
-      "at": 1796263267,
+      "at": 1796265055,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1778,7 +1778,7 @@
      }
     }
    },
-   "tried_at": 1796263267
+   "tried_at": 1796265055
   },
   "train:2027-01-09": {
    "good": {
@@ -1854,8 +1854,10 @@
     }
    },
    "last": {
-    "at": 1796264448,
-    "ok": true
+    "at": 1796265055,
+    "error": "Нет связи с источником (таймаут)",
+    "kind": "network",
+    "ok": false
    },
    "meta": {
     "available_since": 1796262051,
@@ -1870,7 +1872,14 @@
      }
     },
     "first_available_at": 1795095059,
-    "health": {},
+    "health": {
+     "rzd": {
+      "kind": "network",
+      "message": "Нет связи с источником (таймаут)",
+      "notified_at": null,
+      "since": 1796265055
+     }
+    },
     "known": [
      "301У",
      "229Э"
