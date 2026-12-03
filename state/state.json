@@ -1532,7 +1532,7 @@
   "rzd": {
    "excerpt": "{\n  \"OriginStationCode\" : \"2024750\",\n  \"DestinationStationCode\" : \"2000000\",\n  \"Trains\" : [ {\n    \"CarGroups\" : [ {\n      \"Carriers\" : [ \"ФПК\" ],\n      \"CarrierDisplayNames\" : [ \"ФПК\" ],\n      \"ServiceClasses\" : [ \"2К\" ],\n      \"MinPrice\" : 8149.5,\n      \"MaxPrice\" : 12480.4,\n      \"HasPlacesWithChild\" : false,\n      \"HasPlacesForLargeFamily\" : false,\n      \"CarType\" : \"Compartment\",\n      \"CarTypeName\" : \"КУПЕ\",\n      \"PlaceQuantity\" : 0,\n      \"LowerPlaceQuantity\" : 1,\n      \"UpperPlaceQuantity\" : 2,\n      \"LowerSidePlaceQuantity\" : 0,\n      \"UpperSidePlaceQuantity\" : 0,\n      \"PlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"LowerPlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"UpperPlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"MalePlaceQuantity\" : 0,\n      \"FemalePlaceQuantity\" : 0,\n      \"LargeFamilyPlaceQuantity\" : 0,\n      \"EmptyCabinQuantity\" : 0,\n      \"MixedCabinQuantity\" : 0,\n      \"IsSaleForbidden\" : false,\n      \"AvailabilityIndication\" : \"Available\",\n      \"CarDescriptions\" : [ \"Д Ж\" ],\n      \"ServiceClassNameRu\" : null,\n      \"ServiceClassNameEn\" : null,\n      \"InternationalServiceClasses\" : [ \"\" ],\n      \"ServiceCosts\" : [ 450.0 ],\n ",
    "last_error": {
-    "at": 1796301667,
+    "at": 1796304062,
     "excerpt": "",
     "kind": "network",
     "message": "Нет связи с источником (ConnectionError)"
@@ -1881,7 +1881,7 @@
     }
    },
    "last": {
-    "at": 1796301667,
+    "at": 1796304062,
     "error": "Нет связи с источником (ConnectionError)",
     "kind": "network",
     "ok": false
