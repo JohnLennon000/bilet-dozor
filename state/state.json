@@ -1538,8 +1538,8 @@
     "message": "Нет связи с источником (таймаут)"
    },
    "last_ok": {
-    "at": 1796762787,
-    "ms": 6200,
+    "at": 1796793016,
+    "ms": 5073,
     "status": 200
    }
   },
@@ -1552,8 +1552,8 @@
     "message": "Нет связи с источником (ConnectionError)"
    },
    "last_ok": {
-    "at": 1796762787,
-    "ms": 1404,
+    "at": 1796793016,
+    "ms": 1185,
     "status": 200
    }
   }
@@ -1587,7 +1587,7 @@
  "watches": {
   "flight:2026-12-27": {
    "good": {
-    "at": 1796762787,
+    "at": 1796793016,
     "snapshot": {
      "at": 1796762787,
      "date": "2026-12-27",
@@ -1612,7 +1612,7 @@
     }
    },
    "last": {
-    "at": 1796762787,
+    "at": 1796793016,
     "ok": true
    },
    "meta": {
@@ -1630,7 +1630,7 @@
     ],
     "offers_seen": {
      "RT301@2026-12-27T19:40:00+03:00": {
-      "at": 1796762787,
+      "at": 1796793016,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1648,13 +1648,13 @@
      }
     }
    },
-   "tried_at": 1796762787
+   "tried_at": 1796793016
   },
   "flight:2027-01-09": {
    "good": {
-    "at": 1796762787,
+    "at": 1796793016,
     "snapshot": {
-     "at": 1796762787,
+     "at": 1796793016,
      "date": "2027-01-09",
      "offers": [
       {
@@ -1665,9 +1665,9 @@
        "duration_min": 105,
        "flight_number": "RT301",
        "key": "RT301@2027-01-09T20:10:00+03:00",
-       "link": "https://www.aviasales.ru/search/UUA0901MOW1?t=RT17995254001799531700000105UUAVKO_69bb3ce77c6a01e69c8d8b59400efc0b_18723&search_date=08122026&expected_price_uuid=01a2563b-3d26-8030-eed5-09bec1e671a7&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR1%7CTBC1&itinerary_key=zJnTA_jbp04nGXHE0YZEWQ&expected_price_source=share&expected_price_currency=rub&expected_price=18712",
+       "link": "https://www.aviasales.ru/search/UUA0901MOW1?t=RT17995254001799531700000105UUAVKO_69bb3ce77c6a01e69c8d8b59400efc0b_18723&search_date=08122026&expected_price_uuid=01a2563b-3d26-8030-eed5-09bec1e671a7&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR1%7CTBC1&itinerary_key=zJnTA_jbp04nGXHE0YZEWQ&expected_price_source=share&expected_price_currency=rub&expected_price=18713",
        "origin_airport": "UUA",
-       "price": 18712,
+       "price": 18713,
        "source": "travelpayouts",
        "stale": false,
        "transfers": 0
@@ -1677,7 +1677,7 @@
     }
    },
    "last": {
-    "at": 1796762787,
+    "at": 1796793016,
     "ok": true
    },
    "meta": {
@@ -1695,7 +1695,7 @@
     ],
     "offers_seen": {
      "RT301@2027-01-09T20:10:00+03:00": {
-      "at": 1796762787,
+      "at": 1796793016,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1704,22 +1704,22 @@
        "duration_min": 105,
        "flight_number": "RT301",
        "key": "RT301@2027-01-09T20:10:00+03:00",
-       "link": "https://www.aviasales.ru/search/UUA0901MOW1?t=RT17995254001799531700000105UUAVKO_69bb3ce77c6a01e69c8d8b59400efc0b_18723&search_date=08122026&expected_price_uuid=01a2563b-3d26-8030-eed5-09bec1e671a7&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR1%7CTBC1&itinerary_key=zJnTA_jbp04nGXHE0YZEWQ&expected_price_source=share&expected_price_currency=rub&expected_price=18712",
+       "link": "https://www.aviasales.ru/search/UUA0901MOW1?t=RT17995254001799531700000105UUAVKO_69bb3ce77c6a01e69c8d8b59400efc0b_18723&search_date=08122026&expected_price_uuid=01a2563b-3d26-8030-eed5-09bec1e671a7&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR1%7CTBC1&itinerary_key=zJnTA_jbp04nGXHE0YZEWQ&expected_price_source=share&expected_price_currency=rub&expected_price=18713",
        "origin_airport": "UUA",
-       "price": 18712,
+       "price": 18713,
        "source": "travelpayouts",
        "transfers": 0
       }
      }
     }
    },
-   "tried_at": 1796762787
+   "tried_at": 1796793016
   },
   "flight:2027-01-10": {
    "good": {
-    "at": 1796762787,
+    "at": 1796793016,
     "snapshot": {
-     "at": 1796762787,
+     "at": 1796793016,
      "date": "2027-01-10",
      "offers": [
       {
@@ -1730,9 +1730,9 @@
        "duration_min": 105,
        "flight_number": "RT301",
        "key": "RT301@2027-01-10T19:40:00+03:00",
-       "link": "https://www.aviasales.ru/search/UUA1001MOW1?t=RT17996100001799616300000105UUAVKO_8a536d4e39d79e25e76875df0144b632_18694&search_date=08122026&expected_price_uuid=01a256ea-efd9-8031-6cb1-d5a3aa012d82&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR1%7CTBC1&itinerary_key=XaJCgI_tsXir7eUMbgAvHw&expected_price_source=share&expected_price_currency=rub&expected_price=18692",
+       "link": "https://www.aviasales.ru/search/UUA1001MOW1?t=RT17996100001799616300000105UUAVKO_8a536d4e39d79e25e76875df0144b632_18694&search_date=08122026&expected_price_uuid=01a256ea-efd9-8031-6cb1-d5a3aa012d82&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR1%7CTBC1&itinerary_key=XaJCgI_tsXir7eUMbgAvHw&expected_price_source=share&expected_price_currency=rub&expected_price=18693",
        "origin_airport": "UUA",
-       "price": 18692,
+       "price": 18693,
        "source": "travelpayouts",
        "stale": false,
        "transfers": 0
@@ -1742,7 +1742,7 @@
     }
    },
    "last": {
-    "at": 1796762787,
+    "at": 1796793016,
     "ok": true
    },
    "meta": {
@@ -1760,7 +1760,7 @@
     ],
     "offers_seen": {
      "RT301@2027-01-10T19:40:00+03:00": {
-      "at": 1796762787,
+      "at": 1796793016,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1769,26 +1769,26 @@
        "duration_min": 105,
        "flight_number": "RT301",
        "key": "RT301@2027-01-10T19:40:00+03:00",
-       "link": "https://www.aviasales.ru/search/UUA1001MOW1?t=RT17996100001799616300000105UUAVKO_8a536d4e39d79e25e76875df0144b632_18694&search_date=08122026&expected_price_uuid=01a256ea-efd9-8031-6cb1-d5a3aa012d82&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR1%7CTBC1&itinerary_key=XaJCgI_tsXir7eUMbgAvHw&expected_price_source=share&expected_price_currency=rub&expected_price=18692",
+       "link": "https://www.aviasales.ru/search/UUA1001MOW1?t=RT17996100001799616300000105UUAVKO_8a536d4e39d79e25e76875df0144b632_18694&search_date=08122026&expected_price_uuid=01a256ea-efd9-8031-6cb1-d5a3aa012d82&static_fare_key=TY%7CP1%7CH1%7CL1_1_30%7CCH1%7CR1%7CTBC1&itinerary_key=XaJCgI_tsXir7eUMbgAvHw&expected_price_source=share&expected_price_currency=rub&expected_price=18693",
        "origin_airport": "UUA",
-       "price": 18692,
+       "price": 18693,
        "source": "travelpayouts",
        "transfers": 0
       }
      }
     }
    },
-   "tried_at": 1796762787
+   "tried_at": 1796793016
   },
   "train:2027-01-09": {
    "good": {
-    "at": 1796762787,
+    "at": 1796793016,
     "snapshot": {
      "all_numbers": [
       "301У",
       "229Э"
      ],
-     "at": 1796762787,
+     "at": 1796793016,
      "date": "2027-01-09",
      "partial": false,
      "route": {
@@ -1833,20 +1833,20 @@
          "label": "КУПЕ",
          "max_price": 15488,
          "min_price": 9593.1,
-         "seats": 107
+         "seats": 101
         },
         {
          "key": "ReservedSeat|",
          "label": "ПЛАЦ",
          "max_price": 4432.4,
          "min_price": 4210.7,
-         "seats": 11
+         "seats": 13
         }
        ],
        "min_price": 4210.7,
        "no_data": false,
        "number": "229Э",
-       "seats": 118,
+       "seats": 114,
        "to": "Москва Казанская (Казанский вокзал)"
       }
      ],
@@ -1854,7 +1854,7 @@
     }
    },
    "last": {
-    "at": 1796762787,
+    "at": 1796793016,
     "ok": true
    },
    "meta": {
