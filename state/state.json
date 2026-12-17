@@ -1,6 +1,21 @@
 {
- "digest_day": "2026-12-16",
+ "digest_day": "2026-12-17",
  "events": [
+  {
+   "body": "🚆 09.01: есть 44 места, от 11 879 ₽, за сутки +1 731 ₽ (сейчас ошибка источника: Нет связи с источником (таймаут))\n✈️ 27.12: есть 1 вариант(ов), от 6 714 ₽, за сутки +17 ₽\n✈️ 09.01: есть 1 вариант(ов), от 22 914 ₽, за сутки +4 039 ₽\n✈️ 10.01: есть 1 вариант(ов), от 18 852 ₽",
+   "delivery": {
+    "push": {
+     "failed": 0,
+     "ok": 1
+    },
+    "telegram": null
+   },
+   "kind": "digest",
+   "t": 1797487955,
+   "title": "📋 Сводка: слежу за билетами",
+   "urgent": false,
+   "watch": "train:2027-01-09"
+  },
   {
    "body": "РЖД: Нет связи с источником (таймаут). Не получается уже 362 мин — пока это не исправлено, уведомления о билетах не придут.",
    "delivery": {
@@ -1485,21 +1500,6 @@
    "title": "📋 Сводка: слежу за билетами",
    "urgent": false,
    "watch": "train:2027-01-09"
-  },
-  {
-   "body": "Aviasales: Нет связи с источником (ConnectionError). Не получается уже 1560 мин — пока это не исправлено, уведомления о билетах не придут.",
-   "delivery": {
-    "push": {
-     "failed": 1,
-     "ok": 0
-    },
-    "telegram": null
-   },
-   "kind": "source_error",
-   "t": 1795207266,
-   "title": "⚠️ Не могу проверить рейсы 10.01",
-   "urgent": false,
-   "watch": "flight:2027-01-10"
   }
  ],
  "fingerprint": {
@@ -1532,7 +1532,7 @@
   "rzd": {
    "excerpt": "{\n  \"OriginStationCode\" : \"2024750\",\n  \"DestinationStationCode\" : \"2000000\",\n  \"Trains\" : [ {\n    \"CarGroups\" : [ {\n      \"Carriers\" : [ \"ФПК\" ],\n      \"CarrierDisplayNames\" : [ \"ФПК\" ],\n      \"ServiceClasses\" : [ \"2Л\" ],\n      \"MinPrice\" : 11878.9,\n      \"MaxPrice\" : 14736.1,\n      \"HasPlacesWithChild\" : false,\n      \"HasPlacesForLargeFamily\" : false,\n      \"CarType\" : \"Compartment\",\n      \"CarTypeName\" : \"КУПЕ\",\n      \"PlaceQuantity\" : 0,\n      \"LowerPlaceQuantity\" : 11,\n      \"UpperPlaceQuantity\" : 22,\n      \"LowerSidePlaceQuantity\" : 0,\n      \"UpperSidePlaceQuantity\" : 0,\n      \"PlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"LowerPlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"UpperPlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"MalePlaceQuantity\" : 0,\n      \"FemalePlaceQuantity\" : 0,\n      \"LargeFamilyPlaceQuantity\" : 0,\n      \"EmptyCabinQuantity\" : 0,\n      \"MixedCabinQuantity\" : 0,\n      \"IsSaleForbidden\" : false,\n      \"AvailabilityIndication\" : \"Available\",\n      \"CarDescriptions\" : [ \"Ж\" ],\n      \"ServiceClassNameRu\" : null,\n      \"ServiceClassNameEn\" : null,\n      \"InternationalServiceClasses\" : [ \"\" ],\n      \"ServiceCosts\" : [ 450.0 ],\n",
    "last_error": {
-    "at": 1797466842,
+    "at": 1797487955,
     "excerpt": "",
     "kind": "network",
     "message": "Нет связи с источником (таймаут)"
@@ -1552,8 +1552,8 @@
     "message": "Нет связи с источником (ConnectionError)"
    },
    "last_ok": {
-    "at": 1797466842,
-    "ms": 187,
+    "at": 1797487955,
+    "ms": 96,
     "status": 200
    }
   }
@@ -1587,7 +1587,7 @@
  "watches": {
   "flight:2026-12-27": {
    "good": {
-    "at": 1797466842,
+    "at": 1797487955,
     "snapshot": {
      "at": 1797466842,
      "date": "2026-12-27",
@@ -1612,7 +1612,7 @@
     }
    },
    "last": {
-    "at": 1797466842,
+    "at": 1797487955,
     "ok": true
    },
    "meta": {
@@ -1630,7 +1630,7 @@
     ],
     "offers_seen": {
      "RT301@2026-12-27T19:40:00+03:00": {
-      "at": 1797466842,
+      "at": 1797487955,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1648,11 +1648,11 @@
      }
     }
    },
-   "tried_at": 1797466842
+   "tried_at": 1797487955
   },
   "flight:2027-01-09": {
    "good": {
-    "at": 1797466842,
+    "at": 1797487955,
     "snapshot": {
      "at": 1797466842,
      "date": "2027-01-09",
@@ -1677,7 +1677,7 @@
     }
    },
    "last": {
-    "at": 1797466842,
+    "at": 1797487955,
     "ok": true
    },
    "meta": {
@@ -1695,7 +1695,7 @@
     ],
     "offers_seen": {
      "RT301@2027-01-09T20:10:00+03:00": {
-      "at": 1797466842,
+      "at": 1797487955,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1713,11 +1713,11 @@
      }
     }
    },
-   "tried_at": 1797466842
+   "tried_at": 1797487955
   },
   "flight:2027-01-10": {
    "good": {
-    "at": 1797466842,
+    "at": 1797487955,
     "snapshot": {
      "at": 1797466842,
      "date": "2027-01-10",
@@ -1742,7 +1742,7 @@
     }
    },
    "last": {
-    "at": 1797466842,
+    "at": 1797487955,
     "ok": true
    },
    "meta": {
@@ -1760,7 +1760,7 @@
     ],
     "offers_seen": {
      "RT301@2027-01-10T19:40:00+03:00": {
-      "at": 1797466842,
+      "at": 1797487955,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1778,7 +1778,7 @@
      }
     }
    },
-   "tried_at": 1797466842
+   "tried_at": 1797487955
   },
   "train:2027-01-09": {
    "good": {
@@ -1847,7 +1847,7 @@
     }
    },
    "last": {
-    "at": 1797466842,
+    "at": 1797487955,
     "error": "Нет связи с источником (таймаут)",
     "kind": "network",
     "ok": false
