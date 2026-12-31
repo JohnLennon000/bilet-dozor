@@ -2,6 +2,36 @@
  "digest_day": "2026-12-30",
  "events": [
   {
+   "body": "СВ: 22 331 ₽ → 25 555 ₽ (+3 224 ₽, +14%). Мест: 7. За время наблюдения: мин 18 302 ₽, макс 25 555 ₽.",
+   "delivery": {
+    "push": {
+     "failed": 0,
+     "ok": 1
+    },
+    "telegram": null
+   },
+   "kind": "price_changed",
+   "t": 1798681573,
+   "title": "📈 229Э · 09.01: цена выросла",
+   "urgent": false,
+   "watch": "train:2027-01-09"
+  },
+  {
+   "body": "Проверка 09.01.2027 (сб) работает в штатном режиме.",
+   "delivery": {
+    "push": {
+     "failed": 0,
+     "ok": 1
+    },
+    "telegram": null
+   },
+   "kind": "source_recovered",
+   "t": 1798681573,
+   "title": "✅ РЖД снова отвечает",
+   "urgent": false,
+   "watch": "train:2027-01-09"
+  },
+  {
    "body": "Самый дешёвый: 29 425 ₽ → 28 992 ₽ (−433 ₽, −1,5%). ЮВТ Аэро RT301, вылет 19:40 — 28 992 ₽. За время наблюдения: мин 8 203 ₽, макс 29 425 ₽.",
    "delivery": {
     "push": {
@@ -1470,36 +1500,6 @@
    "title": "📉 Бугульма → Москва · 09.01: цена снизилась",
    "urgent": false,
    "watch": "flight:2027-01-09"
-  },
-  {
-   "body": "🚆 09.01: билетов нет, проверено 29.11 08:50\n✈️ 27.12: есть 1 вариант(ов), от 11 310 ₽\n✈️ 09.01: есть 1 вариант(ов), от 18 675 ₽, за сутки −64 ₽\n✈️ 10.01: есть 1 вариант(ов), от 14 941 ₽, за сутки +27 ₽",
-   "delivery": {
-    "push": {
-     "failed": 0,
-     "ok": 1
-    },
-    "telegram": null
-   },
-   "kind": "digest",
-   "t": 1795932067,
-   "title": "📋 Сводка: слежу за билетами",
-   "urgent": false,
-   "watch": "train:2027-01-09"
-  },
-  {
-   "body": "Проверка 09.01.2027 (сб) работает в штатном режиме.",
-   "delivery": {
-    "push": {
-     "failed": 0,
-     "ok": 1
-    },
-    "telegram": null
-   },
-   "kind": "source_recovered",
-   "t": 1795917666,
-   "title": "✅ РЖД снова отвечает",
-   "urgent": false,
-   "watch": "train:2027-01-09"
   }
  ],
  "fingerprint": {
@@ -1530,7 +1530,7 @@
  },
  "sources": {
   "rzd": {
-   "excerpt": "{\n  \"OriginStationCode\" : \"2024750\",\n  \"DestinationStationCode\" : \"2000000\",\n  \"Trains\" : [ {\n    \"CarGroups\" : [ {\n      \"Carriers\" : [ \"ФПК\" ],\n      \"CarrierDisplayNames\" : [ \"ФПК\" ],\n      \"ServiceClasses\" : [ \"1Ф\" ],\n      \"MinPrice\" : 22331.2,\n      \"MaxPrice\" : 22331.2,\n      \"HasPlacesWithChild\" : false,\n      \"HasPlacesForLargeFamily\" : false,\n      \"CarType\" : \"Luxury\",\n      \"CarTypeName\" : \"СВ\",\n      \"PlaceQuantity\" : 0,\n      \"LowerPlaceQuantity\" : 6,\n      \"UpperPlaceQuantity\" : 0,\n      \"LowerSidePlaceQuantity\" : 0,\n      \"UpperSidePlaceQuantity\" : 0,\n      \"PlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"LowerPlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"UpperPlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"MalePlaceQuantity\" : 0,\n      \"FemalePlaceQuantity\" : 1,\n      \"LargeFamilyPlaceQuantity\" : 0,\n      \"EmptyCabinQuantity\" : 0,\n      \"MixedCabinQuantity\" : 5,\n      \"IsSaleForbidden\" : false,\n      \"AvailabilityIndication\" : \"Available\",\n      \"CarDescriptions\" : [ \"МЖ У0\" ],\n      \"ServiceClassNameRu\" : null,\n      \"ServiceClassNameEn\" : null,\n      \"InternationalServiceClasses\" : [ \"\" ],\n      \"ServiceCosts\" : [ 1378.0 ],\n    ",
+   "excerpt": "{\n  \"OriginStationCode\" : \"2024750\",\n  \"DestinationStationCode\" : \"2000000\",\n  \"Trains\" : [ {\n    \"CarGroups\" : [ {\n      \"Carriers\" : [ \"ФПК\" ],\n      \"CarrierDisplayNames\" : [ \"ФПК\" ],\n      \"ServiceClasses\" : [ \"1Ф\" ],\n      \"MinPrice\" : 25554.8,\n      \"MaxPrice\" : 25554.8,\n      \"HasPlacesWithChild\" : false,\n      \"HasPlacesForLargeFamily\" : false,\n      \"CarType\" : \"Luxury\",\n      \"CarTypeName\" : \"СВ\",\n      \"PlaceQuantity\" : 0,\n      \"LowerPlaceQuantity\" : 2,\n      \"UpperPlaceQuantity\" : 0,\n      \"LowerSidePlaceQuantity\" : 0,\n      \"UpperSidePlaceQuantity\" : 0,\n      \"PlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"LowerPlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"UpperPlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"MalePlaceQuantity\" : 0,\n      \"FemalePlaceQuantity\" : 0,\n      \"LargeFamilyPlaceQuantity\" : 0,\n      \"EmptyCabinQuantity\" : 0,\n      \"MixedCabinQuantity\" : 2,\n      \"IsSaleForbidden\" : false,\n      \"AvailabilityIndication\" : \"Available\",\n      \"CarDescriptions\" : [ \"МЖ У0\" ],\n      \"ServiceClassNameRu\" : null,\n      \"ServiceClassNameEn\" : null,\n      \"InternationalServiceClasses\" : [ \"\" ],\n      \"ServiceCosts\" : [ 1378.0 ],\n    ",
    "last_error": {
     "at": 1798665288,
     "excerpt": "",
@@ -1538,8 +1538,8 @@
     "message": "Нет связи с источником (таймаут)"
    },
    "last_ok": {
-    "at": 1798491641,
-    "ms": 1455,
+    "at": 1798681573,
+    "ms": 1118,
     "status": 200
    }
   },
@@ -1552,8 +1552,8 @@
     "message": "Нет связи с источником (ConnectionError)"
    },
    "last_ok": {
-    "at": 1798665288,
-    "ms": 199,
+    "at": 1798681573,
+    "ms": 1014,
     "status": 200
    }
   }
@@ -1587,7 +1587,7 @@
  "watches": {
   "flight:2027-01-09": {
    "good": {
-    "at": 1798665288,
+    "at": 1798681573,
     "snapshot": {
      "at": 1798665288,
      "date": "2027-01-09",
@@ -1612,7 +1612,7 @@
     }
    },
    "last": {
-    "at": 1798665288,
+    "at": 1798681573,
     "ok": true
    },
    "meta": {
@@ -1630,7 +1630,7 @@
     ],
     "offers_seen": {
      "RT301@2027-01-09T20:10:00+03:00": {
-      "at": 1798665288,
+      "at": 1798681573,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1648,11 +1648,11 @@
      }
     }
    },
-   "tried_at": 1798665288
+   "tried_at": 1798681573
   },
   "flight:2027-01-10": {
    "good": {
-    "at": 1798665288,
+    "at": 1798681573,
     "snapshot": {
      "at": 1798665288,
      "date": "2027-01-10",
@@ -1677,7 +1677,7 @@
     }
    },
    "last": {
-    "at": 1798665288,
+    "at": 1798681573,
     "ok": true
    },
    "meta": {
@@ -1695,7 +1695,7 @@
     ],
     "offers_seen": {
      "RT301@2027-01-10T19:40:00+03:00": {
-      "at": 1798665288,
+      "at": 1798681573,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1713,17 +1713,17 @@
      }
     }
    },
-   "tried_at": 1798665288
+   "tried_at": 1798681573
   },
   "train:2027-01-09": {
    "good": {
-    "at": 1798491641,
+    "at": 1798681573,
     "snapshot": {
      "all_numbers": [
       "301У",
       "229Э"
      ],
-     "at": 1798491641,
+     "at": 1798681573,
      "date": "2027-01-09",
      "partial": false,
      "route": {
@@ -1766,22 +1766,22 @@
         {
          "key": "Luxury|",
          "label": "СВ",
-         "max_price": 22331.2,
-         "min_price": 22331.2,
-         "seats": 6
+         "max_price": 25554.8,
+         "min_price": 25554.8,
+         "seats": 2
         },
         {
          "key": "Compartment|",
          "label": "КУПЕ",
-         "max_price": 14736.1,
+         "max_price": 12480.4,
          "min_price": 7969,
-         "seats": 7
+         "seats": 5
         }
        ],
        "min_price": 7969,
        "no_data": false,
        "number": "229Э",
-       "seats": 13,
+       "seats": 7,
        "to": "Москва Казанская (Казанский вокзал)"
       }
      ],
@@ -1789,10 +1789,8 @@
     }
    },
    "last": {
-    "at": 1798665288,
-    "error": "Нет связи с источником (таймаут)",
-    "kind": "network",
-    "ok": false
+    "at": 1798681573,
+    "ok": true
    },
    "meta": {
     "available_since": 1796262051,
@@ -1802,19 +1800,12 @@
       "price": 7969
      },
      "229Э|Luxury|": {
-      "at": 1798453686,
-      "price": 22331.2
+      "at": 1798681573,
+      "price": 25554.8
      }
     },
     "first_available_at": 1795095059,
-    "health": {
-     "rzd": {
-      "kind": "network",
-      "message": "Нет связи с источником (таймаут)",
-      "notified_at": 1798642991,
-      "since": 1798515347
-     }
-    },
+    "health": {},
     "known": [
      "301У",
      "229Э"
