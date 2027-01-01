@@ -2,6 +2,21 @@
  "digest_day": "2026-12-31",
  "events": [
   {
+   "body": "КУПЕ — 2 места от 12 573 ₽. Всего 2 места. Туймазы 05:47 → Москва 05:00.",
+   "delivery": {
+    "push": {
+     "failed": 0,
+     "ok": 1
+    },
+    "telegram": null
+   },
+   "kind": "tickets_appeared",
+   "t": 1798772117,
+   "title": "🚆 Появились билеты 301У · 09.01",
+   "urgent": true,
+   "watch": "train:2027-01-09"
+  },
+  {
    "body": "Было 4 места. Продолжаю следить — сообщу, когда появятся снова.",
    "delivery": {
     "push": {
@@ -1485,21 +1500,6 @@
    "title": "📋 Сводка: слежу за билетами",
    "urgent": false,
    "watch": "train:2027-01-09"
-  },
-  {
-   "body": "РЖД: Нет связи с источником (таймаут). Не получается уже 100 мин — пока это не исправлено, уведомления о билетах не придут.",
-   "delivery": {
-    "push": {
-     "failed": 0,
-     "ok": 1
-    },
-    "telegram": null
-   },
-   "kind": "source_error",
-   "t": 1796014867,
-   "title": "⚠️ Не могу проверить билеты РЖД 09.01",
-   "urgent": false,
-   "watch": "train:2027-01-09"
   }
  ],
  "fingerprint": {
@@ -1530,7 +1530,7 @@
  },
  "sources": {
   "rzd": {
-   "excerpt": "{\n  \"OriginStationCode\" : \"2024750\",\n  \"DestinationStationCode\" : \"2000000\",\n  \"Trains\" : [ {\n    \"CarGroups\" : [ {\n      \"Carriers\" : [ \"ФПК\" ],\n      \"CarrierDisplayNames\" : [ \"ФПК\" ],\n      \"ServiceClasses\" : [ \"1Ф\" ],\n      \"MinPrice\" : 25554.8,\n      \"MaxPrice\" : 25554.8,\n      \"HasPlacesWithChild\" : false,\n      \"HasPlacesForLargeFamily\" : false,\n      \"CarType\" : \"Luxury\",\n      \"CarTypeName\" : \"СВ\",\n      \"PlaceQuantity\" : 0,\n      \"LowerPlaceQuantity\" : 2,\n      \"UpperPlaceQuantity\" : 0,\n      \"LowerSidePlaceQuantity\" : 0,\n      \"UpperSidePlaceQuantity\" : 0,\n      \"PlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"LowerPlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"UpperPlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"MalePlaceQuantity\" : 0,\n      \"FemalePlaceQuantity\" : 0,\n      \"LargeFamilyPlaceQuantity\" : 0,\n      \"EmptyCabinQuantity\" : 0,\n      \"MixedCabinQuantity\" : 2,\n      \"IsSaleForbidden\" : false,\n      \"AvailabilityIndication\" : \"Available\",\n      \"CarDescriptions\" : [ \"МЖ У0\" ],\n      \"ServiceClassNameRu\" : null,\n      \"ServiceClassNameEn\" : null,\n      \"InternationalServiceClasses\" : [ \"\" ],\n      \"ServiceCosts\" : [ 1378.0 ],\n    ",
+   "excerpt": "{\n  \"OriginStationCode\" : \"2024750\",\n  \"DestinationStationCode\" : \"2000000\",\n  \"Trains\" : [ {\n    \"CarGroups\" : [ {\n      \"Carriers\" : [ \"ФПК\" ],\n      \"CarrierDisplayNames\" : [ \"ФПК\" ],\n      \"ServiceClasses\" : [ \"2К\" ],\n      \"MinPrice\" : 12572.7,\n      \"MaxPrice\" : 12572.7,\n      \"HasPlacesWithChild\" : false,\n      \"HasPlacesForLargeFamily\" : false,\n      \"CarType\" : \"Compartment\",\n      \"CarTypeName\" : \"КУПЕ\",\n      \"PlaceQuantity\" : 0,\n      \"LowerPlaceQuantity\" : 0,\n      \"UpperPlaceQuantity\" : 1,\n      \"LowerSidePlaceQuantity\" : 0,\n      \"UpperSidePlaceQuantity\" : 0,\n      \"PlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"LowerPlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"UpperPlacesWithConditionalRefundableTariffQuantity\" : 0,\n      \"MalePlaceQuantity\" : 0,\n      \"FemalePlaceQuantity\" : 0,\n      \"LargeFamilyPlaceQuantity\" : 0,\n      \"EmptyCabinQuantity\" : 0,\n      \"MixedCabinQuantity\" : 0,\n      \"IsSaleForbidden\" : false,\n      \"AvailabilityIndication\" : \"Available\",\n      \"CarDescriptions\" : [ \"Д Ж\" ],\n      \"ServiceClassNameRu\" : null,\n      \"ServiceClassNameEn\" : null,\n      \"InternationalServiceClasses\" : [ \"\" ],\n      \"ServiceCosts\" : [ 450.0 ],\n",
    "last_error": {
     "at": 1798665288,
     "excerpt": "",
@@ -1538,8 +1538,8 @@
     "message": "Нет связи с источником (таймаут)"
    },
    "last_ok": {
-    "at": 1798755625,
-    "ms": 1717,
+    "at": 1798772117,
+    "ms": 2317,
     "status": 200
    }
   },
@@ -1552,8 +1552,8 @@
     "message": "Нет связи с источником (ConnectionError)"
    },
    "last_ok": {
-    "at": 1798755625,
-    "ms": 2954,
+    "at": 1798772117,
+    "ms": 2508,
     "status": 200
    }
   }
@@ -1587,7 +1587,7 @@
  "watches": {
   "flight:2027-01-09": {
    "good": {
-    "at": 1798755625,
+    "at": 1798772117,
     "snapshot": {
      "at": 1798755625,
      "date": "2027-01-09",
@@ -1612,7 +1612,7 @@
     }
    },
    "last": {
-    "at": 1798755625,
+    "at": 1798772117,
     "ok": true
    },
    "meta": {
@@ -1630,7 +1630,7 @@
     ],
     "offers_seen": {
      "RT301@2027-01-09T20:10:00+03:00": {
-      "at": 1798755625,
+      "at": 1798772117,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1648,11 +1648,11 @@
      }
     }
    },
-   "tried_at": 1798755625
+   "tried_at": 1798772117
   },
   "flight:2027-01-10": {
    "good": {
-    "at": 1798755625,
+    "at": 1798772117,
     "snapshot": {
      "at": 1798755625,
      "date": "2027-01-10",
@@ -1677,7 +1677,7 @@
     }
    },
    "last": {
-    "at": 1798755625,
+    "at": 1798772117,
     "ok": true
    },
    "meta": {
@@ -1695,7 +1695,7 @@
     ],
     "offers_seen": {
      "RT301@2027-01-10T19:40:00+03:00": {
-      "at": 1798755625,
+      "at": 1798772117,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1713,17 +1713,17 @@
      }
     }
    },
-   "tried_at": 1798755625
+   "tried_at": 1798772117
   },
   "train:2027-01-09": {
    "good": {
-    "at": 1798755625,
+    "at": 1798772117,
     "snapshot": {
      "all_numbers": [
       "301У",
       "229Э"
      ],
-     "at": 1798755625,
+     "at": 1798772117,
      "date": "2027-01-09",
      "partial": false,
      "route": {
@@ -1749,11 +1749,19 @@
        "depart_local": "2027-01-09T05:47:00",
        "display_number": "301У",
        "from": "Туймазы",
-       "groups": [],
-       "min_price": null,
+       "groups": [
+        {
+         "key": "Compartment|",
+         "label": "КУПЕ",
+         "max_price": 12572.7,
+         "min_price": 12572.7,
+         "seats": 2
+        }
+       ],
+       "min_price": 12572.7,
        "no_data": false,
        "number": "301У",
-       "seats": 0,
+       "seats": 2,
        "to": "Москва Казанская (Казанский вокзал)"
       },
       {
@@ -1789,7 +1797,7 @@
     }
    },
    "last": {
-    "at": 1798755625,
+    "at": 1798772117,
     "ok": true
    },
    "meta": {
@@ -1802,6 +1810,10 @@
      "229Э|Luxury|": {
       "at": 1798681573,
       "price": 25554.8
+     },
+     "301У|Compartment|": {
+      "at": 1798772117,
+      "price": 12572.7
      }
     },
     "first_available_at": 1795095059,
