@@ -1538,13 +1538,13 @@
     "message": "Нет связи с источником (таймаут)"
    },
    "last_ok": {
-    "at": 1798869959,
-    "ms": 1018,
+    "at": 1798896794,
+    "ms": 2164,
     "status": 200
    }
   },
   "travelpayouts": {
-   "excerpt": "{\"data\":[{\"flight_number\":\"301\",\"link\":\"/search/UUA0901MOW1?t=RT17995254001799531700000105UUAVKO_69bb3ce77c6a01e69c8d8b59400efc0b_22942\\u0026search_date=01012027\\u0026expected_price_uuid=01a2d314-b6cc-8030-2fbd-56dfda5fe8ac\\u0026static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1\\u0026itinerary_key=zJnTA_jbp04nGXHE0YZEWQ\\u0026expected_price_source=share\\u0026expected_price_currency=rub\\u0026expected_price=22942\",\"origin_airport\":\"UUA\",\"destination_airport\":\"VKO\",\"departure_at\":\"2027-01-09T20:10:00+03:00\",\"airline\":\"RT\",\"destination\":\"MOW\",\"origin\":\"UUA\",\"price\":22942,\"gate\":\"OneTwoTrip\",\"return_transfers\":0,\"duration\":105,\"duration_to\":105,\"duration_back\":0,\"transfers\":0}],\"currency\":\"rub\",\"success\":true}",
+   "excerpt": "{\"data\":[{\"flight_number\":\"301\",\"link\":\"/search/UUA0901MOW1?t=RT17995254001799531700000105UUAVKO_69bb3ce77c6a01e69c8d8b59400efc0b_22942\\u0026search_date=02012027\\u0026expected_price_uuid=01a2d5c2-b26f-8030-e60c-d111ea76227c\\u0026static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1\\u0026itinerary_key=zJnTA_jbp04nGXHE0YZEWQ\\u0026expected_price_source=share\\u0026expected_price_currency=rub\\u0026expected_price=22942\",\"origin_airport\":\"UUA\",\"destination_airport\":\"VKO\",\"departure_at\":\"2027-01-09T20:10:00+03:00\",\"airline\":\"RT\",\"destination\":\"MOW\",\"origin\":\"UUA\",\"price\":22942,\"gate\":\"OneTwoTrip\",\"return_transfers\":0,\"duration\":105,\"duration_to\":105,\"duration_back\":0,\"transfers\":0}],\"currency\":\"rub\",\"success\":true}",
    "last_error": {
     "at": 1796369936,
     "excerpt": "",
@@ -1552,8 +1552,8 @@
     "message": "Нет связи с источником (ConnectionError)"
    },
    "last_ok": {
-    "at": 1798869959,
-    "ms": 5745,
+    "at": 1798896794,
+    "ms": 1299,
     "status": 200
    }
   }
@@ -1587,9 +1587,9 @@
  "watches": {
   "flight:2027-01-09": {
    "good": {
-    "at": 1798869959,
+    "at": 1798896794,
     "snapshot": {
-     "at": 1798848612,
+     "at": 1798896794,
      "date": "2027-01-09",
      "offers": [
       {
@@ -1600,7 +1600,7 @@
        "duration_min": 105,
        "flight_number": "RT301",
        "key": "RT301@2027-01-09T20:10:00+03:00",
-       "link": "https://www.aviasales.ru/search/UUA0901MOW1?t=RT17995254001799531700000105UUAVKO_69bb3ce77c6a01e69c8d8b59400efc0b_22942&search_date=01012027&expected_price_uuid=01a2d314-b6cc-8030-2fbd-56dfda5fe8ac&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=zJnTA_jbp04nGXHE0YZEWQ&expected_price_source=share&expected_price_currency=rub&expected_price=22942",
+       "link": "https://www.aviasales.ru/search/UUA0901MOW1?t=RT17995254001799531700000105UUAVKO_69bb3ce77c6a01e69c8d8b59400efc0b_22942&search_date=02012027&expected_price_uuid=01a2d5c2-b26f-8030-e60c-d111ea76227c&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=zJnTA_jbp04nGXHE0YZEWQ&expected_price_source=share&expected_price_currency=rub&expected_price=22942",
        "origin_airport": "UUA",
        "price": 22942,
        "source": "travelpayouts",
@@ -1612,7 +1612,7 @@
     }
    },
    "last": {
-    "at": 1798869959,
+    "at": 1798896794,
     "ok": true
    },
    "meta": {
@@ -1630,7 +1630,7 @@
     ],
     "offers_seen": {
      "RT301@2027-01-09T20:10:00+03:00": {
-      "at": 1798869959,
+      "at": 1798896794,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1639,7 +1639,7 @@
        "duration_min": 105,
        "flight_number": "RT301",
        "key": "RT301@2027-01-09T20:10:00+03:00",
-       "link": "https://www.aviasales.ru/search/UUA0901MOW1?t=RT17995254001799531700000105UUAVKO_69bb3ce77c6a01e69c8d8b59400efc0b_22942&search_date=01012027&expected_price_uuid=01a2d314-b6cc-8030-2fbd-56dfda5fe8ac&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=zJnTA_jbp04nGXHE0YZEWQ&expected_price_source=share&expected_price_currency=rub&expected_price=22942",
+       "link": "https://www.aviasales.ru/search/UUA0901MOW1?t=RT17995254001799531700000105UUAVKO_69bb3ce77c6a01e69c8d8b59400efc0b_22942&search_date=02012027&expected_price_uuid=01a2d5c2-b26f-8030-e60c-d111ea76227c&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=zJnTA_jbp04nGXHE0YZEWQ&expected_price_source=share&expected_price_currency=rub&expected_price=22942",
        "origin_airport": "UUA",
        "price": 22942,
        "source": "travelpayouts",
@@ -1648,13 +1648,13 @@
      }
     }
    },
-   "tried_at": 1798869959
+   "tried_at": 1798896794
   },
   "flight:2027-01-10": {
    "good": {
-    "at": 1798869959,
+    "at": 1798896794,
     "snapshot": {
-     "at": 1798848612,
+     "at": 1798896794,
      "date": "2027-01-10",
      "offers": [
       {
@@ -1665,9 +1665,9 @@
        "duration_min": 105,
        "flight_number": "RT301",
        "key": "RT301@2027-01-10T19:40:00+03:00",
-       "link": "https://www.aviasales.ru/search/UUA1001MOW1?t=RT17996100001799616300000105UUAVKO_8a536d4e39d79e25e76875df0144b632_28992&search_date=01012027&expected_price_uuid=01a2d390-d2e0-8030-2824-71fc608520cf&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=XaJCgI_tsXir7eUMbgAvHw&expected_price_source=share&expected_price_currency=rub&expected_price=29019",
+       "link": "https://www.aviasales.ru/search/UUA1001MOW1?t=RT17996100001799616300000105UUAVKO_8a536d4e39d79e25e76875df0144b632_28992&search_date=02012027&expected_price_uuid=01a2d65f-7185-8030-2af6-be2353c578f1&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=XaJCgI_tsXir7eUMbgAvHw&expected_price_source=share&expected_price_currency=rub&expected_price=28992",
        "origin_airport": "UUA",
-       "price": 29019,
+       "price": 28992,
        "source": "travelpayouts",
        "stale": false,
        "transfers": 0
@@ -1677,7 +1677,7 @@
     }
    },
    "last": {
-    "at": 1798869959,
+    "at": 1798896794,
     "ok": true
    },
    "meta": {
@@ -1695,7 +1695,7 @@
     ],
     "offers_seen": {
      "RT301@2027-01-10T19:40:00+03:00": {
-      "at": 1798869959,
+      "at": 1798896794,
       "offer": {
        "airline": "RT",
        "airline_name": "ЮВТ Аэро",
@@ -1704,26 +1704,26 @@
        "duration_min": 105,
        "flight_number": "RT301",
        "key": "RT301@2027-01-10T19:40:00+03:00",
-       "link": "https://www.aviasales.ru/search/UUA1001MOW1?t=RT17996100001799616300000105UUAVKO_8a536d4e39d79e25e76875df0144b632_28992&search_date=01012027&expected_price_uuid=01a2d390-d2e0-8030-2824-71fc608520cf&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=XaJCgI_tsXir7eUMbgAvHw&expected_price_source=share&expected_price_currency=rub&expected_price=29019",
+       "link": "https://www.aviasales.ru/search/UUA1001MOW1?t=RT17996100001799616300000105UUAVKO_8a536d4e39d79e25e76875df0144b632_28992&search_date=02012027&expected_price_uuid=01a2d65f-7185-8030-2af6-be2353c578f1&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=XaJCgI_tsXir7eUMbgAvHw&expected_price_source=share&expected_price_currency=rub&expected_price=28992",
        "origin_airport": "UUA",
-       "price": 29019,
+       "price": 28992,
        "source": "travelpayouts",
        "transfers": 0
       }
      }
     }
    },
-   "tried_at": 1798869959
+   "tried_at": 1798896794
   },
   "train:2027-01-09": {
    "good": {
-    "at": 1798869959,
+    "at": 1798896794,
     "snapshot": {
      "all_numbers": [
       "301У",
       "229Э"
      ],
-     "at": 1798869959,
+     "at": 1798896794,
      "date": "2027-01-09",
      "partial": false,
      "route": {
@@ -1773,7 +1773,7 @@
         {
          "key": "Compartment|",
          "label": "КУПЕ",
-         "max_price": 15488,
+         "max_price": 14736.1,
          "min_price": 7969,
          "seats": 4
         }
@@ -1789,7 +1789,7 @@
     }
    },
    "last": {
-    "at": 1798869959,
+    "at": 1798896794,
     "ok": true
    },
    "meta": {
